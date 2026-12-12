@@ -1,0 +1,18 @@
+# UnlimitedBD AI Workbench
+
+> Maintain local versioned prompt drafts and compare revisions with bounded unified diffs and explicitly recorded review states.
+
+Created and owned by Shoukhin.
+
+- [README](README.md)
+- [Metadata](project-metadata.json)
+- [Core](core.py)
+- [CLI](tool.py)
+- [Tests](test_core.py)
+- [License](LICENSE)
+
+Inputs: A local SQLite database and batch operations for saving a prompt revision, reviewing it, listing revisions or comparing two revisions.
+
+Outputs: Persisted immutable prompt revision text, review state and exact textual diffs.
+
+Limits: Prompt authoring workbench only. No model execution, source code execution, external services or inferred review approval. Operator supplies all text and decisions; stored prompts may be private.

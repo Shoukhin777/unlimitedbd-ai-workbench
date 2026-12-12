@@ -1,0 +1,30 @@
+{
+  "operations": [
+    {
+      "action": "save",
+      "name": "demo",
+      "text": "Summarize the document."
+    },
+    {
+      "action": "save",
+      "name": "demo",
+      "text": "Summarize the document in three points."
+    },
+    {
+      "action": "review",
+      "name": "demo",
+      "version": 2,
+      "state": "accepted"
+    },
+    {
+      "action": "diff",
+      "name": "demo",
+      "left": 1,
+      "right": 2
+    },
+    {
+      "action": "list",
+      "name": "demo"
+    }
+  ]
+}
